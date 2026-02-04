@@ -5,7 +5,7 @@ import { pickRandom } from "./pick-random"
 const random = {
     pick: pickRandom,
     float: randomFloat,
-    integer: randomInteger,
+    int: randomInteger,
 }
 
 export default random

@@ -1,5 +1,6 @@
 {
   "name": "@marcuth/random",
+  "description": "Random utilities",
   "version": "0.1.0",
   "type": "commonjs",
   "main": "./dist/index.js",
@@ -18,6 +19,7 @@
     "access": "public"
   },
   "keywords": [
+    "random",
     "marcuth"
   ],
   "author": "Marcuth",
